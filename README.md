@@ -1,6 +1,6 @@
-# My First Project
+Hi 👋, I'm Anjali Dixit
 
-Hi, I am Anjali Dixit.
-I am pursuing BCA from Amity University.
-
-This repository contains my programming practice and projects.
+🎓 BCA Student at Amity University
+💻 Learning C, C++, Python and Web Development
+🌱 Currently improving my coding skills
+🚀 Aspiring Software Developer
